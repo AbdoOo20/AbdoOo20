@@ -31,6 +31,13 @@
       <img src="https://raw.githubusercontent.com/AbdoOo20/Images/refs/heads/main/profile/telegram.png" height="50"/></a>
   </p>
 
+### Technical Skills & Tools
+<p align="left">
+  <img src="https://go-skill-icons.vercel.app/api/icons?i=dotnet,cs,angular,rxjs,redux,jest,flutter,dart,typescript,html,css,js,sqlserver,postgres,mongodb,redis,firebase,rabbitmq,docker,nginx,git,postman,swagger,cpp&perline=11" style="height:120px;"/>
+</p>
+
+<br clear="both"/>
+
 ### Latest Projects
 <table>
   <tr>
@@ -39,9 +46,3 @@
     <td align="center" width="33%"><a href="https://abdooo20.github.io/full_stack_projects/Bako/"><img src="https://raw.githubusercontent.com/AbdoOo20/Images/refs/heads/main/Bako/1.jpg" alt="Bako"/></a><br><b>Bako</b><br><sub>Mobile bundles marketplace with guaranteed payment</sub><br><sub>.NET 10 · Angular · SignalR</sub></td>
   </tr>
 </table>
-
-### Technical Skills & Tools
-<p align="left">
-  <img src="https://go-skill-icons.vercel.app/api/icons?i=dotnet,cs,angular,rxjs,redux,jest,flutter,dart,typescript,html,css,js,sqlserver,postgres,mongodb,redis,firebase,rabbitmq,docker,nginx,git,postman,swagger,cpp&perline=11" style="height:120px;"/>
-</p>
-

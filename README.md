@@ -1,6 +1,8 @@
 <h1 align="center">Hi 👋, I'm Abdelrahman Emad</h1>
 
-<h2 align="center">Software Engineer | .NET Developer | Flutter Developer | Angular Developer</h2>
+<h2 align="center">Senior Software Developer | .NET · Angular · SQL Server</h2>
+
+<p align="center">📍 Riyadh, Saudi Arabia</p>
 
 <br>
 
@@ -23,7 +25,7 @@
       <img src="https://raw.githubusercontent.com/AbdoOo20/Images/refs/heads/main/profile/gmail.png" height="50"/></a> &nbsp;
     <a href="https://www.linkedin.com/in/abdoemad/">
       <img src="https://raw.githubusercontent.com/AbdoOo20/Images/refs/heads/main/profile/linkedin.png" height="50"/></a> &nbsp;
-    <a href="https://wa.me/0201018754602">
+    <a href="https://wa.me/966563700283">
       <img src="https://raw.githubusercontent.com/AbdoOo20/Images/refs/heads/main/profile/whatsapp.png" height="50"/></a> &nbsp;
     <a href="https://t.me/Abdo_Emad_20">
       <img src="https://raw.githubusercontent.com/AbdoOo20/Images/refs/heads/main/profile/telegram.png" height="50"/></a>
